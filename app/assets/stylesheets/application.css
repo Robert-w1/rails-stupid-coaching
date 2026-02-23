@@ -13,3 +13,17 @@
  *= require_tree .
  *= require_self
  */
+
+.message {
+  padding: 10px 15px;
+  margin: 10px;
+}
+
+#answer {
+  background-color: rgb(238, 238, 214);
+  font-weight: bold;
+}
+
+#answer p {
+  font-weight: normal;
+}

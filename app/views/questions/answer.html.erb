@@ -1,0 +1,12 @@
+<div class="container p-5">
+  <h1>Answer page</h1>
+  <div id="question" class="message">
+    <%= params[:question] %>
+    <p>-You</p>
+  </div>
+  <div id="answer" class="message">
+    <%= @answer %>
+    <p>-Your coach</p>
+  </div>
+  <%= link_to "Ask a new question", :ask %>
+</div>
